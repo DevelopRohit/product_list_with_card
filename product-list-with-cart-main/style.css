@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: rgb(240, 227, 215);
+}
+
+.container {
+    display: flex;
+}
+
+.left_side {
+    margin-top: 40px;
+    margin-left: 50px;
+    width: 60vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+
+}
+
+.cards {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.food_item {
+    height: 15vw;
+    border-radius: 10px;
+}
+
+.shop_btn {
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.card_btn img {
+    width: 20px;
+}
+
+.card_btn {
+    padding: 7px;
+    border-radius: 15px;
+    border: 1px solid orangered;
+    display: flex;
+    width: 120px;
+    position: relative;
+    bottom: 20px;
+    cursor: pointer;
+    left: 50px;
+}
+
+/* Hover effect on the whole button */
+.card_btn:hover {
+    background-color: orangered;
+    color: white;
+    /* optional for better visibility */
+}
+
+/* Hover effect specifically for the image inside */
+.card_btn img:hover {
+    background-color: orangered;
+    /* will work if img supports background */
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+p {
+    color: rgb(244, 155, 38);
+}
+
+h4 {
+    color: rgb(88, 75, 75);
+    margin-top: 5px;
+}
+
+.ammount {
+    color: orangered;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.bill_card {
+    width: 20%;
+    height: fit-content;
+    background: white;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bill_head {
+    color: orangered;
+}
+
+.polution {
+    background-color: rgb(234, 226, 216);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.confirm button {
+    background-color: orangered;
+    padding: 10px;
+    width: 20vw;
+    border-radius: 20px;
+    border: none;
+    font-weight: bold;
+    color: aliceblue;
+    margin-top: 15px;
+}
+
+.order_ammount {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+
+}
+
+/* .order_card{
+    position:sticky ;
+    bottom: 10px;
+}
+ */
+
+.order_item {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.quan_price {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.ammount_order {
+    display: flex;
+    gap: 10px;
+}
+
+.cancal_btn {
+    cursor: pointer;
+}
+
+.quantity {
+    color: orangered;
+    margin-top: 5px;
+}
+
+.price_parpis,
+.totalpic_price {
+    color: gray;
+    font-size: small;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.popup_container {
+    position: fixed;
+    background-color: rgb(255, 68, 0);
+    width: 30vw;
+    height: 13vw;
+    padding: 10px;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    display: none;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.rigth_popup {
+    background-color: aliceblue;
+    display: block;
+    font-size: x-large;
+    margin-left: 50%;
+    position: relative;
+    bottom: 30px;
+    box-shadow: 0 4px 10px rgba(50, 86, 84, 0.3);
+    border-radius: 50%;
+    text-align: center;
+    height: 40px;
+    width: 40px;
+}
+h1{
+    margin-bottom: 10px;
+}
+h5{
+    font-size: large;
+    color: white;
+}
+.popup_p{
+    margin-top: 20px;
+    color: antiquewhite;
+}
